@@ -18,7 +18,7 @@ MIC = os.getenv('MIC_DEVICE', 'plughw:CARD=Device,DEV=0')
 WHISPER = Path.home() / 'whisper.cpp'
 RECORD_SECONDS = 5
 DEVICE = os.getenv('CAMERA_DEVICE', '/dev/video0')
-HOST = os.getenv('VISION_HOST', '127.0.0.1')
+HOST = os.getenv('VISION_HOST', '0.0.0.0')
 PORT = 5000
 lock = threading.Lock()
 inference_lock = threading.Lock()
